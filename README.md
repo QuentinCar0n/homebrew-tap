@@ -1,6 +1,6 @@
 # QuentinCar0n Homebrew tap
 
-This is a Homebrew tap (a third-party cask repository) that installs macOS apps by Quentin Caron with `brew`. It currently holds one cask, `multiclaude`, for [MultiClaude](https://github.com/QuentinCar0n/multiclaude), a menu bar app that runs several Claude desktop accounts side by side. The casks live here instead of in the official `homebrew/cask` repository because the apps are ad hoc signed and not notarized by Apple.
+This is a Homebrew tap (a third-party cask repository) that installs macOS apps by Quentin Caron with `brew`. It holds two casks: `multiclaude`, for [MultiClaude](https://github.com/QuentinCar0n/multiclaude), a menu bar app that runs several Claude desktop accounts side by side, and `vitals`, for [Vitals](https://github.com/QuentinCar0n/vitals-releases), a menu bar system monitor. Both apps are signed with Developer ID and notarized by Apple.
 
 ## Quick start
 
@@ -17,7 +17,7 @@ Then open MultiClaude from Applications and click the ✳ icon in the menu bar. 
 | --- | --- |
 | Tap name | `quentincar0n/tap` |
 | Repository | [QuentinCar0n/homebrew-tap](https://github.com/QuentinCar0n/homebrew-tap) |
-| Casks | 1 (`multiclaude`) |
+| Casks | 2 (`multiclaude`, `vitals`) |
 | Platform | macOS |
 | Install | `brew install --cask quentincar0n/tap/<cask>` |
 
@@ -25,11 +25,13 @@ Then open MultiClaude from Applications and click the ✳ icon in the menu bar. 
 
 | Cask | App | Version | Requires | What it is |
 | --- | --- | --- | --- | --- |
-| `multiclaude` | [MultiClaude](https://github.com/QuentinCar0n/multiclaude) | 1.11 | macOS 15 Sequoia or later | Menu bar app to run several Claude desktop accounts side by side |
+| `multiclaude` | [MultiClaude](https://github.com/QuentinCar0n/multiclaude) | 1.13 | macOS 15 Sequoia or later | Menu bar app to run several Claude desktop accounts side by side |
+| `vitals` | [Vitals](https://github.com/QuentinCar0n/vitals-releases) | 1.3.1 | macOS 15 Sequoia or later | Menu bar system monitor with a disk cleaner |
 
 Details per cask, read from [`Casks/`](Casks):
 
 - **`multiclaude`** ([`Casks/multiclaude.rb`](Casks/multiclaude.rb)). Downloads `MultiClaude-<version>.zip` from the [MultiClaude releases](https://github.com/QuentinCar0n/multiclaude/releases), installs `MultiClaude.app` and links the `multiclaude` command line tool from `MultiClaude.app/Contents/Helpers/multiclaude` onto your `PATH`. MultiClaude opens the Claude desktop app, which must be installed in `/Applications` ([download Claude](https://claude.ai/download)).
+- **`vitals`** ([`Casks/vitals.rb`](Casks/vitals.rb)). Downloads `Vitals-<version>.zip` from the [Vitals releases](https://github.com/QuentinCar0n/vitals-releases/releases) and installs `Vitals.app`. Install with `brew install --cask quentincar0n/tap/vitals`. `brew uninstall --zap` also removes `~/Library/Application Support/Vitals` and `~/Library/Logs/Vitals`.
 
 ## Install
 
