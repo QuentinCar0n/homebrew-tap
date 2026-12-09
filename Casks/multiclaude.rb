@@ -1,6 +1,6 @@
 cask "multiclaude" do
-  version "1.13"
-  sha256 "853c4f180f108d41a18345001ab7560aa213015fda879bcadda4cfca10baaa10"
+  version "1.13.1"
+  sha256 "07c2d8a26a7c91c1c6a72505b2d684b107e308e6bc6f9620f0e9c429fc14a676"
 
   url "https://github.com/QuentinCar0n/multiclaude/releases/download/v#{version}/MultiClaude-#{version}.zip"
   name "MultiClaude"
